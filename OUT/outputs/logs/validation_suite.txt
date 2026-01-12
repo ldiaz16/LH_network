@@ -1,0 +1,31 @@
+[PASS] Gate3.5 A1 one row per airport: rows=433, distinct_airports=433
+[PASS] Gate3.5 A2 candidate implies scale/growth/breadth: violations=0
+[WARN] Gate3.5 A3 stability optionality: count=0
+[PASS] Gate3.5 B1 impossible values: neg_pax=0, neg_dest=0, neg_vol=0, bad_cagr=0
+[PASS] Gate3.5 B2 history flags align with NULLs: bad_5yr=0, bad_2yr=0
+[INFO] Gate3.5 B3 latest full year: latest_full_year=2024
+[WARN] Gate3.5 C3 candidate list size: gateway_candidate_count=24
+[INFO] Gate3.5 C1 top CAGR raw: ILG(2.091,124,920); MDH(0.743,434); GYY(0.716,5,400); HVN(0.646,589,267); VRB(0.640,88,478); APF(0.584,618); LMT(0.563,28); LRU(0.466,2,102); BAF(0.458,1,218); ANP(0.351,18)
+[INFO] Gate3.5 C2 top dest delta raw: ACY(61,118,499,879); AFW(50,109,4,897); DAL(47,169,8,800,474); HVN(44,65,589,267); RNO(44,122,2,354,499); PAE(43,82,276,190); MCO(41,187,24,155,930); ILG(41,54,124,920); ACK(39,89,152,017); RDU(37,165,7,329,103)
+[PASS] Gate3.5 D1 major hubs not candidates: candidates=[]
+[PASS] Gate3.5 D2 leisure hubs excluded: candidates=[]
+[PASS] Gate3.5 D3 artifacts excluded: candidates=[]
+[INFO] Gate3.5 E1 borderline scale: ACY(pax=499,879,scale=False,growth=False,breadth=True,candidate=False); HVN(pax=589,267,scale=True,growth=True,breadth=True,candidate=True)
+[PASS] Gate3.5 E2 no candidates without 5yr history: count=0
+[PASS] Gate3.5 E3 AK airports excluded: candidates=[]
+[INFO] Gate3.5 G stress tests: no_stability=24, scale_750k=17, dest_delta_5=29
+[PASS] Gate4.5 A1 one row per CBSA: rows=16, distinct_geoids=16
+[PASS] Gate4.5 A2 CBSA name present: missing_names=0
+[PASS] Gate4.5 A3 core economics present: missing_rows=0
+[PASS] Gate4.5 A4 referential integrity to Gate4: extra=[], missing=[]
+[PASS] Gate4.5 B1 income scale check: bad_rows=0
+[PASS] Gate4.5 B2 income hierarchy: bad_rows=0
+[PASS] Gate4.5 B3 population growth bounds: bad_rows=0
+[PASS] Gate4.5 B4 industry share bounds: bad_business=0, bad_finance=0
+[PASS] Gate4.5 B5 unemployment bounds: bad_rows=0
+[PASS] Gate4.5 C1 high dest delta with negative pop growth: rows=0
+[PASS] Gate4.5 C2 high intl share with low income: rows=0
+[PASS] Gate4.5 C3 leisure risk confirmation: rows=0
+[INFO] Gate4.5 C4 spillover check: Fresno, CA(income=71897,unemp=7.9,intl=0.276); Riverside-San Bernardino-Ontario, CA(income=86031,unemp=5.2,intl=0.148)
+
+Summary: PASS=21, WARN=2, FAIL=0, INFO=6

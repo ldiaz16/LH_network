@@ -1,0 +1,27 @@
+Gate 3 airport metrics summary
+Latest full year: 2024
+Airports output: 433
+
+Top 10 by dom_dest_delta_5yr:
+  ACY: delta=61, dest_latest=118, dom_pax_latest=499,879
+  AFW: delta=50, dest_latest=109, dom_pax_latest=4,897
+  DAL: delta=47, dest_latest=169, dom_pax_latest=8,800,474
+  HVN: delta=44, dest_latest=65, dom_pax_latest=589,267
+  RNO: delta=44, dest_latest=122, dom_pax_latest=2,354,499
+  PAE: delta=43, dest_latest=82, dom_pax_latest=276,190
+  MCO: delta=41, dest_latest=187, dom_pax_latest=24,155,930
+  ILG: delta=41, dest_latest=54, dom_pax_latest=124,920
+  ACK: delta=39, dest_latest=89, dom_pax_latest=152,017
+  RDU: delta=37, dest_latest=165, dom_pax_latest=7,329,103
+
+Top 10 by dom_pax_cagr_5yr (pax >= 100k):
+  ILG: cagr=2.0906202788929193, dom_pax_latest=124,920
+  HVN: cagr=0.6462643628578657, dom_pax_latest=589,267
+  SRQ: cagr=0.17094237111556132, dom_pax_latest=2,111,730
+  IDA: cagr=0.11328403582497715, dom_pax_latest=303,275
+  LRD: cagr=0.11065058111728887, dom_pax_latest=153,873
+  BZN: cagr=0.10973439490127057, dom_pax_latest=1,323,434
+  HRL: cagr=0.09978947086154855, dom_pax_latest=541,991
+  ACV: cagr=0.09187673741897262, dom_pax_latest=133,682
+  BFL: cagr=0.08515217647603723, dom_pax_latest=195,456
+  BRO: cagr=0.08403251997291372, dom_pax_latest=188,149

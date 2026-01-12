@@ -1,0 +1,22 @@
+[INFO] RouteLaunch A1 row count: rows=733
+[PASS] RouteLaunch A2 unique key: rows=733, distinct_keys=733
+[PASS] RouteLaunch A3 duplicate keys: duplicates=0
+[PASS] RouteLaunch B1 required fields present: missing_carrier=0, missing_orig=0, missing_dest=0, missing_direction=0, missing_launch=0
+[PASS] RouteLaunch B2 period formatting: bad_launch=0, bad_first_seen=0
+[PASS] RouteLaunch B3 first_seen <= launch: violations=0
+[PASS] RouteLaunch B4 direction values: invalid=0
+[PASS] RouteLaunch B5 event_type values: invalid=0
+[PASS] RouteLaunch B6 confidence values: invalid=0
+[PASS] RouteLaunch C1 non-negative evidence: bad_dep=0, bad_pax=0
+[PASS] RouteLaunch C2 meets min thresholds: below_threshold=0 (min_dep=12, min_pax=1000)
+[PASS] RouteLaunch E1 transatlantic truth: mismatches=0; examples=none
+[PASS] RouteLaunch E2 new/restart coherence: new_mislabels=0, restart_mislabels=0; examples=none
+[PASS] RouteLaunch E3 persistence check: non_persistent=0; examples=none
+[INFO] RouteLaunch D1 direction split: NA->EU=367, EU->NA=366
+[INFO] RouteLaunch D2 event_type split: NEW=547, RESTART=186
+[INFO] RouteLaunch D3 top carriers: DL(111); UA(88); AA(84); EI(32); DY(30); B6(26); BA(25); DI(22); DE(21); IB(20)
+[INFO] RouteLaunch D4 top origins: JFK(47); BOS(31); EWR(29); LHR(28); FRA(27); LGW(26); CDG(25); DUB(23); LAX(22); FCO(20)
+[INFO] RouteLaunch D5 top destinations: JFK(45); BOS(32); EWR(29); LHR(28); LGW(26); FRA(26); CDG(25); DUB(23); LAX(22); FCO(19)
+[INFO] RouteLaunch D6 launches by year: 2019(209); 2020(2); 2021(34); 2022(253); 2023(85); 2024(78); 2025(72)
+
+Summary: PASS=13, WARN=0, FAIL=0, INFO=7

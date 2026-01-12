@@ -1,0 +1,71 @@
+============================================================
+Gate 4.6: CBSA Profile Clustering Report
+============================================================
+
+Input CBSAs: 16
+Features: intl_share (x), composite_business (y)
+Composite y weights: business_share=0.6, income=0.4
+
+Silhouette scores by k:
+  k=2: silhouette=0.465, inertia=17.5
+  k=3: silhouette=0.426, inertia=8.8
+  k=4: silhouette=0.425, inertia=6.0
+  k=5: silhouette=0.404, inertia=4.0
+
+Using forced k=3
+
+Final model: k=3, inertia=8.82
+
+----------------------------------------
+Stability Tests
+----------------------------------------
+Seed stability score: 100.00%
+Perturbation flip rate: mean=1.94%, max=28.50%
+
+----------------------------------------
+Cluster Profiles
+----------------------------------------
+
+Cluster 0: Leisure/seasonal domestic
+  Size: 7 CBSAs
+  Mean intl_share: 6.3%
+  Mean business_services_share: 36.3%
+  Mean median_household_income: $72,387
+
+Cluster 1: Business-leaning domestic
+  Size: 6 CBSAs
+  Mean intl_share: 2.5%
+  Mean business_services_share: 45.9%
+  Mean median_household_income: $85,100
+
+Cluster 2: International gateway
+  Size: 3 CBSAs
+  Mean intl_share: 46.6%
+  Mean business_services_share: 42.8%
+  Mean median_household_income: $88,113
+
+----------------------------------------
+CBSA Assignments
+----------------------------------------
+  Fresno, CA: Leisure/seasonal domestic -> Leisure/VFR international (intl=27.6%, conf=0.69)
+  Riverside-San Bernardino-Ontario, CA: Leisure/seasonal domestic -> Leisure/VFR international (intl=14.8%, conf=2.52)
+  North Port-Bradenton-Sarasota, FL: Leisure/seasonal domestic (intl=0.9%, conf=0.50) [BORDERLINE]
+  El Paso, TX: Leisure/seasonal domestic (intl=0.9%, conf=1.67)
+  Savannah, GA: Leisure/seasonal domestic (intl=0.1%, conf=1.93)
+  Panama City-Panama City Beach, FL: Leisure/seasonal domestic (intl=0.0%, conf=3.77)
+  Asheville, NC: Leisure/seasonal domestic (intl=0.0%, conf=1.08)
+  Austin-Round Rock-San Marcos, TX: Business-leaning domestic (intl=9.6%, conf=0.91)
+  Nashville-Davidson--Murfreesboro--Franklin, TN: Business-leaning domestic (intl=4.2%, conf=4.15)
+  Charleston-North Charleston, SC: Business-leaning domestic (intl=0.8%, conf=2.58)
+  Colorado Springs, CO: Business-leaning domestic (intl=0.2%, conf=7.75)
+  Syracuse, NY: Business-leaning domestic (intl=0.1%, conf=0.25) [BORDERLINE]
+  Bozeman, MT: Business-leaning domestic (intl=0.0%, conf=9.18)
+  New York-Newark-Jersey City, NY-NJ: International gateway -> Premium international (intl=51.8%, conf=1.99)
+  Miami-Fort Lauderdale-West Palm Beach, FL: International gateway -> Premium international (intl=48.4%, conf=1.16)
+  Los Angeles-Long Beach-Anaheim, CA: International gateway -> Premium international (intl=39.5%, conf=3.69)
+
+----------------------------------------
+Borderline Cases (Strategic Notes)
+----------------------------------------
+  Syracuse, NY: Sits between business-leaning and leisure profiles (conf=0.25). Market characteristics are mixed.
+  North Port-Bradenton-Sarasota, FL: Borderline case (conf=0.50). Consider strategic context when positioning.

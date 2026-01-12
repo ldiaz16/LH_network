@@ -1,0 +1,29 @@
+T100 coverage report (minimal tables)
+Columns: year, month, origin, dest, carrier, pax, seats, departures, lf_raw, lf_valid, lf
+Departures source: DEPARTURES_PERFORMED
+Start year filter: 2017
+
+Latest year/month:
+  domestic: 2025-09
+  international: 2025-09
+  overall: 2025-09
+
+Negative values:
+  domestic: pax=0, seats=0
+  international: pax=0, seats=0
+
+Load factor (lf_raw) range and outliers (lf_raw < 0 or lf_raw > 1.2):
+  domestic: min=0.0, max=2.0, outliers=21
+  international: min=0.0, max=1.5, outliers=2
+
+Top 10 airports by pax (origin + destination, domestic + international):
+  ATL: 701,542,695
+  DFW: 529,867,321
+  ORD: 519,590,596
+  LAX: 517,143,565
+  DEN: 504,354,111
+  JFK: 396,297,528
+  LAS: 361,559,097
+  MCO: 357,916,310
+  CLT: 356,277,657
+  SEA: 333,022,174

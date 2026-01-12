@@ -1,0 +1,72 @@
+============================================================
+Gate 4.6: CBSA Profile Clustering Report
+============================================================
+
+Input CBSAs: 16
+Features: intl_share (x), composite_business (y)
+Composite y weights: business_share=0.6, income=0.4
+
+Silhouette scores by k:
+  k=2: silhouette=0.488, inertia=17.3
+  k=3: silhouette=0.455, inertia=8.2
+  k=4: silhouette=0.471, inertia=5.0
+  k=5: silhouette=0.448, inertia=3.2
+
+Using forced k=3
+
+Final model: k=3, inertia=8.20
+
+----------------------------------------
+Stability Tests
+----------------------------------------
+Seed stability score: 100.00%
+Perturbation flip rate: mean=4.75%, max=38.00%
+
+----------------------------------------
+Cluster Profiles
+----------------------------------------
+
+Cluster 0: Business-leaning domestic
+  Size: 6 CBSAs
+  Mean intl_share: 2.5%
+  Mean business_services_share: 45.9%
+  Mean median_household_income: $85,100
+
+Cluster 1: International gateway
+  Size: 2 CBSAs
+  Mean intl_share: 95.0%
+  Mean business_services_share: 44.9%
+  Mean median_household_income: $95,430
+
+Cluster 2: Leisure/seasonal domestic
+  Size: 8 CBSAs
+  Mean intl_share: 16.0%
+  Mean business_services_share: 36.6%
+  Mean median_household_income: $72,524
+
+----------------------------------------
+CBSA Assignments
+----------------------------------------
+  Austin-Round Rock-San Marcos, TX: Business-leaning domestic (intl=9.6%, conf=1.15)
+  Nashville-Davidson--Murfreesboro--Franklin, TN: Business-leaning domestic (intl=4.2%, conf=4.39)
+  Charleston-North Charleston, SC: Business-leaning domestic (intl=0.8%, conf=2.68)
+  Colorado Springs, CO: Business-leaning domestic (intl=0.2%, conf=9.02)
+  Syracuse, NY: Business-leaning domestic (intl=0.1%, conf=0.29) [BORDERLINE]
+  Bozeman, MT: Business-leaning domestic (intl=0.0%, conf=10.00)
+  New York-Newark-Jersey City, NY-NJ: International gateway -> Premium international (intl=97.8%, conf=7.29)
+  Los Angeles-Long Beach-Anaheim, CA: International gateway -> Premium international (intl=92.1%, conf=6.61)
+  Miami-Fort Lauderdale-West Palm Beach, FL: Leisure/seasonal domestic -> Leisure/VFR international (intl=61.7%, conf=0.35) [BORDERLINE]
+  Riverside-San Bernardino-Ontario, CA: Leisure/seasonal domestic -> Leisure/VFR international (intl=36.5%, conf=1.96)
+  Fresno, CA: Leisure/seasonal domestic -> Leisure/VFR international (intl=27.6%, conf=2.72)
+  North Port-Bradenton-Sarasota, FL: Leisure/seasonal domestic (intl=0.9%, conf=0.39) [BORDERLINE]
+  El Paso, TX: Leisure/seasonal domestic (intl=0.9%, conf=1.42)
+  Savannah, GA: Leisure/seasonal domestic (intl=0.1%, conf=1.43)
+  Panama City-Panama City Beach, FL: Leisure/seasonal domestic (intl=0.0%, conf=2.45)
+  Asheville, NC: Leisure/seasonal domestic (intl=0.0%, conf=0.86)
+
+----------------------------------------
+Borderline Cases (Strategic Notes)
+----------------------------------------
+  Miami-Fort Lauderdale-West Palm Beach, FL: Sits at the boundary between premium international and leisure-international profiles. High intl_share (61.7%) but lower business/income metrics suggest leisure-weighted traffic.
+  Syracuse, NY: Sits between business-leaning and leisure profiles (conf=0.29). Market characteristics are mixed.
+  North Port-Bradenton-Sarasota, FL: Borderline case (conf=0.39). Consider strategic context when positioning.

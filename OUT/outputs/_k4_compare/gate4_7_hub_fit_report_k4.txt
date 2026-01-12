@@ -1,0 +1,119 @@
+======================================================================
+Gate 4.7: CBSA-Hub Fit Scoring Report
+======================================================================
+
+Methodology: Strategic fit scoring across 5 dimensions
+  - Demand fit (30%): Business/leisure/premium alignment
+  - Network fit (25%): Hub connectivity, feed potential
+  - Risk fit (20%): Volatility tolerance, market stability
+  - Scale fit (15%): Market size vs hub capacity
+  - Strategic fit (10%): Opportunity, cargo, differentiation
+
+----------------------------------------------------------------------
+Hub Profiles (Lufthansa Group)
+----------------------------------------------------------------------
+  FRA (Frankfurt): business=0.9, leisure=0.4, risk_tol=0.5
+  MUC (Munich): business=0.8, leisure=0.6, risk_tol=0.6
+  ZRH (Zurich): business=0.8, leisure=0.5, risk_tol=0.3
+  VIE (Vienna): business=0.5, leisure=0.8, risk_tol=0.7
+  BRU (Brussels): business=0.7, leisure=0.6, risk_tol=0.6
+
+----------------------------------------------------------------------
+CBSA-Hub Fit Results
+----------------------------------------------------------------------
+
+Colorado Springs, CO
+  Best: MUC (67.4) - Moderate
+  Scores: demand=64, network=59, risk=89, scale=50, strategic=80
+  Runner-up: FRA (67.3)
+  Colorado Springs, CO is best suited for service via Munich, where strong business demand match; underserved international business market. Frankfurt is a viable alternative.
+
+Miami-Fort Lauderdale-West Palm Beach, FL
+  Best: VIE (70.6) - Strong
+  Scores: demand=57, network=70, risk=92, scale=74, strategic=64
+  Runner-up: MUC (64.7)
+  Miami-Fort Lauderdale-West Palm Beach, FL is best suited for service via Vienna, where leisure-friendly profile; multi-airport CBSA suits flexible hub. Munich is a viable alternative.
+
+Los Angeles-Long Beach-Anaheim, CA
+  Best: ZRH (66.6) - Moderate
+  Scores: demand=85, network=54, risk=84, scale=33, strategic=58
+  Runner-up: FRA (66.5)
+  Los Angeles-Long Beach-Anaheim, CA is best suited for service via Zurich, where strong business demand match; premium yield alignment. Frankfurt is a viable alternative.
+
+Panama City-Panama City Beach, FL
+  Best: VIE (60.9) - Moderate
+  Scores: demand=58, network=52, risk=79, scale=57, strategic=60
+  Runner-up: MUC (52.9)
+  Panama City-Panama City Beach, FL is best suited for service via Vienna, where leisure-friendly profile; hub tolerates market volatility; hub capacity suits emerging market. Munich is a viable alternative.
+
+Nashville-Davidson--Murfreesboro--Franklin, TN
+  Best: MUC (71.9) - Strong
+  Scores: demand=53, network=76, risk=89, scale=75, strategic=80
+  Runner-up: FRA (71.5)
+  Nashville-Davidson--Murfreesboro--Franklin, TN is best suited for service via Munich, where strong business demand match; growth trajectory matches hub appetite; underserved international business market. Frankfurt is a viable alternative.
+
+Charleston-North Charleston, SC
+  Best: MUC (65.1) - Moderate
+  Scores: demand=53, network=62, risk=89, scale=53, strategic=80
+  Runner-up: FRA (64.1)
+  Charleston-North Charleston, SC is best suited for service via Munich, where strong business demand match; underserved international business market. Frankfurt is a viable alternative.
+
+Syracuse, NY
+  Best: VIE (62.9) - Moderate
+  Scores: demand=57, network=58, risk=86, scale=53, strategic=60
+  Runner-up: BRU (55.1)
+  Syracuse, NY is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Brussels is a viable alternative.
+
+Asheville, NC
+  Best: VIE (65.3) - Moderate
+  Scores: demand=58, network=54, risk=92, scale=66, strategic=60
+  Runner-up: MUC (58.5)
+  Asheville, NC is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Munich is a viable alternative.
+
+Savannah, GA
+  Best: VIE (64.6) - Moderate
+  Scores: demand=57, network=58, risk=92, scale=56, strategic=60
+  Runner-up: BRU (57.1)
+  Savannah, GA is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Brussels is a viable alternative.
+
+Bozeman, MT
+  Best: MUC (70.1) - Strong
+  Scores: demand=64, network=57, risk=89, scale=70, strategic=80
+  Runner-up: FRA (67.9)
+  Bozeman, MT is best suited for service via Munich, where strong business demand match; growth trajectory matches hub appetite; underserved international business market. Frankfurt is a viable alternative.
+
+Austin-Round Rock-San Marcos, TX
+  Best: MUC (76.4) - Strong
+  Scores: demand=66, network=71, risk=89, scale=86, strategic=80
+  Runner-up: FRA (76.3)
+  Austin-Round Rock-San Marcos, TX is best suited for service via Munich, where strong business demand match; growth trajectory matches hub appetite; underserved international business market. Frankfurt is a viable alternative.
+
+Fresno, CA
+  Best: VIE (63.3) - Moderate
+  Scores: demand=58, network=54, risk=92, scale=51, strategic=64
+  Runner-up: BRU (55.1)
+  Fresno, CA is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Brussels is a viable alternative.
+
+New York-Newark-Jersey City, NY-NJ
+  Best: FRA (75.4) - Strong
+  Scores: demand=82, network=85, risk=88, scale=43, strategic=56
+  Runner-up: MUC (75.4)
+  New York-Newark-Jersey City, NY-NJ is best suited for service via Frankfurt, where strong business demand match; premium yield alignment; strong hub connectivity leverages domestic feed. Munich is a viable alternative.
+
+Riverside-San Bernardino-Ontario, CA
+  Best: VIE (64.2) - Moderate
+  Scores: demand=58, network=56, risk=79, scale=70, strategic=64
+  Runner-up: MUC (58.8)
+  Riverside-San Bernardino-Ontario, CA is best suited for service via Vienna, where leisure-friendly profile; hub tolerates market volatility; hub capacity suits emerging market. Munich is a viable alternative.
+
+North Port-Bradenton-Sarasota, FL
+  Best: VIE (66.4) - Moderate
+  Scores: demand=56, network=58, risk=92, scale=70, strategic=60
+  Runner-up: MUC (60.3)
+  North Port-Bradenton-Sarasota, FL is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Munich is a viable alternative.
+
+El Paso, TX
+  Best: VIE (66.8) - Moderate
+  Scores: demand=60, network=61, risk=92, scale=60, strategic=60
+  Runner-up: MUC (60.4)
+  El Paso, TX is best suited for service via Vienna, where leisure-friendly profile; hub capacity suits emerging market. Munich is a viable alternative.

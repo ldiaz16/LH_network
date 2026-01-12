@@ -1,0 +1,90 @@
+======================================================================
+GATE 5: FUTURE GATEWAY READINESS REPORT
+======================================================================
+Generated: 2026-01-11 14:29
+
+----------------------------------------------------------------------
+DATA SOURCES & COVERAGE
+----------------------------------------------------------------------
+  BEA CAINC1: Population & Income (2018-2023)
+  BLS LAUS: Unemployment (2021-2024)
+  FHFA HPI: Housing Price Index (2018-2023)
+
+  CBSAs analyzed: 16
+  Population data: 16/16
+  Income data: 16/16
+  Unemployment data: 16/16
+  HPI data: 13/16
+
+----------------------------------------------------------------------
+FGRI TIER DISTRIBUTION
+----------------------------------------------------------------------
+  High: 9 CBSAs
+  Medium: 6 CBSAs
+  Monitor: 1 CBSAs
+
+----------------------------------------------------------------------
+FGRI SCORING FRAMEWORK
+----------------------------------------------------------------------
+  Component Weights:
+    - Population Momentum:    30%
+    - Economic Upgrading:     25%
+    - Network Momentum:       25%
+    - Intl Under-penetration: 20%
+
+  Tier Thresholds:
+    - High:    >= 60 points
+    - Medium:  40-59 points
+    - Monitor: < 40 points
+
+----------------------------------------------------------------------
+TOP FUTURE WATCHLIST CBSAs
+----------------------------------------------------------------------
+
+  Charleston-North Charleston, SC Metro Area
+    FGRI Score: 87.5 (High)
+    Components: pop=2, econ=2, network=1, intl_gap=2
+
+  Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area
+    FGRI Score: 87.5 (High)
+    Components: pop=2, econ=2, network=1, intl_gap=2
+
+  North Port-Bradenton-Sarasota, FL Metro Area
+    FGRI Score: 77.5 (High)
+    Components: pop=2, econ=1, network=2, intl_gap=1
+
+  Bozeman, MT Metro Area
+    FGRI Score: 70.0 (High)
+    Components: pop=0, econ=2, network=2, intl_gap=2
+
+  Miami-Fort Lauderdale-West Palm Beach, FL Metro Area
+    FGRI Score: 67.5 (High)
+    Components: pop=2, econ=1, network=2, intl_gap=0
+
+----------------------------------------------------------------------
+STRATEGIC INTEGRATION: HUB FIT + FUTURE READINESS
+----------------------------------------------------------------------
+
+  Markets ready TODAY with STRONG future trajectory:
+    - Nashville-Davidson--Murfreesboro--Franklin, TN -> MUC (fit=71.9, FGRI=87.5)
+    - Bozeman, MT -> MUC (fit=70.1, FGRI=70.0)
+    - Austin-Round Rock-San Marcos, TX -> MUC (fit=76.4, FGRI=60.0)
+
+  Markets to INCUBATE (moderate fit, high future readiness):
+    - Miami-Fort Lauderdale-West Palm Beach, FL -> VIE (fit=69.4, FGRI=67.5)
+    - Panama City-Panama City Beach, FL -> VIE (fit=60.9, FGRI=65.0)
+    - Charleston-North Charleston, SC -> MUC (fit=65.1, FGRI=87.5)
+    - Syracuse, NY -> VIE (fit=62.9, FGRI=60.0)
+    - Asheville, NC -> VIE (fit=65.3, FGRI=62.5)
+    - North Port-Bradenton-Sarasota, FL -> VIE (fit=65.2, FGRI=77.5)
+
+----------------------------------------------------------------------
+DATA LIMITATIONS
+----------------------------------------------------------------------
+  - HPI data unavailable for: Los Angeles-Long Beach-Anaheim, Miami-Fort Lauderdale-West Palm Beach, New York-Newark-Jersey City
+  - Business share delta requires multi-year ACS (not available)
+  - Unemployment baseline is 2021 (post-COVID), not pre-COVID
+
+======================================================================
+END OF REPORT
+======================================================================

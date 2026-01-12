@@ -1,0 +1,138 @@
+======================================================================
+UPSIDE VS STABILITY FRAMEWORK
+======================================================================
+
+CONCEPTUAL FRAMEWORK
+----------------------------------------------------------------------
+
+UPSIDE INDICATORS (Growth Potential):
+  • Population growth (CAGR + acceleration)
+  • Destination expansion (new routes added)
+  • International gap (underserved = opportunity)
+  • Housing momentum (wealth effect)
+
+STABILITY INDICATORS (Operational Resilience):
+  • Business services share (corporate travel base)
+  • Income level (premium demand capacity)
+  • Unemployment rate (economic health)
+  • Load factor volatility (predictable operations)
+
+INTERPRETATION GUIDANCE:
+  - High stability markets can succeed without explosive growth
+    (corporate demand provides reliable base load)
+  - High growth markets may need time to mature
+    (volatility creates scheduling risk)
+  - Load-factor-relevant signals (volatility, business share)
+    should be weighted upward in operational planning
+
+QUADRANT DISTRIBUTION
+----------------------------------------------------------------------
+
+STAR (High Growth + High Stability):
+  • Austin-Round Rock-San Marcos, TX
+    Upside: 82.7, Stability: 81.8
+    Hub: MUC (Strong)
+  • Nashville-Davidson--Murfreesboro--Franklin, TN
+    Upside: 76.4, Stability: 67.1
+    Hub: MUC (Strong)
+  • Bozeman, MT
+    Upside: 81.3, Stability: 62.0
+    Hub: MUC (Strong)
+  • Charleston-North Charleston, SC
+    Upside: 78.2, Stability: 60.9
+    Hub: MUC (Moderate)
+  • Savannah, GA
+    Upside: 76.4, Stability: 52.5
+    Hub: VIE (Moderate)
+  • Colorado Springs, CO
+    Upside: 58.3, Stability: 66.1
+    Hub: MUC (Moderate)
+  • Syracuse, NY
+    Upside: 55.7, Stability: 60.4
+    Hub: VIE (Moderate)
+  • Miami-Fort Lauderdale-West Palm Beach, FL
+    Upside: 55.3, Stability: 56.7
+    Hub: MUC (Moderate)
+
+STEADY PERFORMER (Lower Growth, High Stability):
+  • Los Angeles-Long Beach-Anaheim, CA
+    Upside: 37.9, Stability: 62.6
+    Hub: ZRH (Moderate)
+  • New York-Newark-Jersey City, NY-NJ
+    Upside: 29.4, Stability: 69.4
+    Hub: FRA (Strong)
+
+GROWTH BET (High Growth, Lower Stability):
+  • North Port-Bradenton-Sarasota, FL
+    Upside: 95.9, Stability: 47.7
+    Hub: VIE (Moderate)
+  • Asheville, NC
+    Upside: 73.8, Stability: 42.8
+    Hub: VIE (Moderate)
+  • El Paso, TX
+    Upside: 63.0, Stability: 41.4
+    Hub: VIE (Moderate)
+  • Panama City-Panama City Beach, FL
+    Upside: 63.6, Stability: 35.2
+    Hub: VIE (Moderate)
+  • Riverside-San Bernardino-Ontario, CA
+    Upside: 66.5, Stability: 32.2
+    Hub: VIE (Moderate)
+
+WATCH LIST (Lower Growth + Lower Stability):
+  • Fresno, CA
+    Upside: 41.0, Stability: 27.9
+    Hub: VIE (Moderate)
+
+
+2×2 CHART DATA (for visualization)
+----------------------------------------------------------------------
+
+X-axis: Upside Score (0-100)
+Y-axis: Stability Score (0-100)
+Center lines at 50
+
+Market                                          Upside  Stability
+-----------------------------------------------------------------
+Austin-Round Rock-San Marcos, TX                  82.7       81.8
+Nashville-Davidson--Murfreesboro--Franklin, TN     76.4       67.1
+Bozeman, MT                                       81.3       62.0
+Charleston-North Charleston, SC                   78.2       60.9
+Savannah, GA                                      76.4       52.5
+Colorado Springs, CO                              58.3       66.1
+Syracuse, NY                                      55.7       60.4
+Miami-Fort Lauderdale-West Palm Beach, FL         55.3       56.7
+Los Angeles-Long Beach-Anaheim, CA                37.9       62.6
+New York-Newark-Jersey City, NY-NJ                29.4       69.4
+North Port-Bradenton-Sarasota, FL                 95.9       47.7
+Asheville, NC                                     73.8       42.8
+El Paso, TX                                       63.0       41.4
+Panama City-Panama City Beach, FL                 63.6       35.2
+Riverside-San Bernardino-Ontario, CA              66.5       32.2
+Fresno, CA                                        41.0       27.9
+
+
+LOAD-FACTOR INTERPRETATION (Refinement 2)
+----------------------------------------------------------------------
+
+For operational planning, emphasize these signals:
+
+1. VOLATILITY (Primary)
+   Low volatility markets provide predictable load factors
+   Critical for long-haul route profitability
+
+2. BUSINESS SHARE (Secondary)
+   Higher business share = more consistent weekly demand
+   Less seasonal variation, better off-peak performance
+
+3. UNEMPLOYMENT (Tertiary)
+   Low unemployment signals strong local economy
+   Reduces risk of sudden demand collapse
+
+Markets ranking HIGH on these stability indicators can succeed
+even without explosive growth metrics. This explains why mature
+business markets outperform faster-growing leisure destinations.
+
+======================================================================
+END OF REPORT
+======================================================================

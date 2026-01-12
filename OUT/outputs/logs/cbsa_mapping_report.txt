@@ -1,0 +1,49 @@
+CBSA mapping report
+Airports input: OUT/data/raw/airports/airports.csv
+CBSA GeoJSON: IN/Information/CBSA/cbsa.geojson
+T100 domestic: OUT/data/processed/t100_dom_min.parquet
+T100 international: OUT/data/processed/t100_int_min.parquet
+Airports CRS: EPSG:4326
+CBSA CRS: EPSG:4269
+
+Counts:
+  airport universe (T100): 3132
+  missing in airports reference: 1460
+  non-US airports excluded: 1093
+  US airports in universe: 579
+  US airports missing coords: 17
+  mapped (polygon): 446
+  mapped (override): 0
+  unmapped: 133
+
+Coverage:
+  total domestic pax (US airports): 11,048,424,266
+  mapped domestic pax: 11,029,000,835
+  pct covered: 99.82%
+
+Top 25 unmapped by pax:
+  BET: 2,181,535 (no_cbsa_match)
+  SIT: 1,768,336 (no_cbsa_match)
+  SCC: 1,299,364 (no_cbsa_match)
+  ADQ: 1,203,663 (no_cbsa_match)
+  ENA: 1,099,605 (no_cbsa_match)
+  OME: 1,039,400 (no_cbsa_match)
+  OTZ: 1,001,279 (no_cbsa_match)
+  PSG: 792,155 (no_cbsa_match)
+  WRG: 785,905 (no_cbsa_match)
+  BRW: 686,218 (no_cbsa_match)
+  AKN: 611,246 (no_cbsa_match)
+  DLG: 503,157 (no_cbsa_match)
+  CDV: 494,669 (no_cbsa_match)
+  HOM: 477,311 (no_cbsa_match)
+  PIH: 394,330 (no_cbsa_match)
+  RHI: 363,744 (no_cbsa_match)
+  DUT: 329,301 (no_cbsa_match)
+  PQI: 228,989 (no_cbsa_match)
+  INL: 199,538 (no_cbsa_match)
+  GAL: 168,891 (no_cbsa_match)
+  FRD: 158,257 (no_cbsa_match)
+  GST: 146,947 (no_cbsa_match)
+  BHB: 129,524 (no_cbsa_match)
+  CDB: 128,921 (no_cbsa_match)
+  HNS: 123,785 (no_cbsa_match)

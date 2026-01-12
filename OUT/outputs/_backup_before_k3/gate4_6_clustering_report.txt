@@ -1,0 +1,65 @@
+============================================================
+Gate 4.6: CBSA Profile Clustering Report
+============================================================
+
+Input CBSAs: 16
+Features: intl_share (x), composite_business (y)
+Composite y weights: business_share=0.6, income=0.4
+
+Silhouette scores by k:
+  k=2: silhouette=0.465, inertia=17.5
+  k=3: silhouette=0.426, inertia=8.8
+  k=4: silhouette=0.425, inertia=6.0
+  k=5: silhouette=0.404, inertia=4.0
+
+Auto-selected k=2 (best silhouette with small-k preference)
+
+Final model: k=2, inertia=17.47
+
+----------------------------------------
+Stability Tests
+----------------------------------------
+Seed stability score: 100.00%
+Perturbation flip rate: mean=2.84%, max=27.00%
+
+----------------------------------------
+Cluster Profiles
+----------------------------------------
+
+Cluster 0: Domestic
+  Size: 12 CBSAs
+  Mean intl_share: 4.1%
+  Mean business_services_share: 39.7%
+  Mean median_household_income: $76,639
+
+Cluster 1: International gateway
+  Size: 4 CBSAs
+  Mean intl_share: 37.3%
+  Mean business_services_share: 45.2%
+  Mean median_household_income: $90,494
+
+----------------------------------------
+CBSA Assignments
+----------------------------------------
+  Fresno, CA: Domestic -> Leisure/VFR international (intl=27.6%, conf=0.39) [BORDERLINE]
+  Riverside-San Bernardino-Ontario, CA: Domestic -> Leisure/VFR international (intl=14.8%, conf=1.76)
+  Nashville-Davidson--Murfreesboro--Franklin, TN: Domestic (intl=4.2%, conf=1.31)
+  North Port-Bradenton-Sarasota, FL: Domestic (intl=0.9%, conf=10.00)
+  El Paso, TX: Domestic (intl=0.9%, conf=1.24)
+  Charleston-North Charleston, SC: Domestic (intl=0.8%, conf=1.84)
+  Colorado Springs, CO: Domestic (intl=0.2%, conf=0.64)
+  Savannah, GA: Domestic (intl=0.1%, conf=6.21)
+  Syracuse, NY: Domestic (intl=0.1%, conf=4.85)
+  Bozeman, MT: Domestic (intl=0.0%, conf=1.05)
+  Panama City-Panama City Beach, FL: Domestic (intl=0.0%, conf=2.77)
+  Asheville, NC: Domestic (intl=0.0%, conf=8.48)
+  New York-Newark-Jersey City, NY-NJ: International gateway -> Premium international (intl=51.8%, conf=2.31)
+  Miami-Fort Lauderdale-West Palm Beach, FL: International gateway -> Premium international (intl=48.4%, conf=0.55)
+  Los Angeles-Long Beach-Anaheim, CA: International gateway -> Premium international (intl=39.5%, conf=8.97)
+  Austin-Round Rock-San Marcos, TX: International gateway -> Premium international (intl=9.6%, conf=0.24) [BORDERLINE]
+
+----------------------------------------
+Borderline Cases (Strategic Notes)
+----------------------------------------
+  Austin-Round Rock-San Marcos, TX: Strong international gateway but confidence (0.24) suggests some domestic characteristics.
+  Fresno, CA: Sits at the boundary between premium international and leisure-international profiles. High intl_share (27.6%) but lower business/income metrics suggest leisure-weighted traffic.
