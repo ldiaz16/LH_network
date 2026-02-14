@@ -999,6 +999,7 @@ def main() -> int:
             writer.writeheader()
             for row in failures:
                 writer.writerow(row)
+        print(f"Wrote {failures_path}")
     elif failures_path.exists():
         failures_path.unlink()
 

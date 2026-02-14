@@ -1,0 +1,7 @@
+[PASS] DecisionSnapshots A1 row count: rows=2223, expected=2223
+[PASS] DecisionSnapshots A2 unique key: distinct=2223
+[PASS] DecisionSnapshots A3 required fields present: missing_carrier=0, missing_orig=0, missing_dest=0, missing_market=0, missing_market_sorted=0, missing_launch_period=0, missing_launch_period_id=0, missing_decision_period=0, missing_decision_period_id=0, missing_trail_q=0, missing_trail_start=0, missing_trail_end=0
+[PASS] DecisionSnapshots B1 lag/window logic: invalid_lag=0, invalid_period_order=0, invalid_trail_q=0, invalid_trail_start=0, invalid_trail_end=0
+[PASS] DecisionSnapshots B2 decision period format: mismatches=0
+[PASS] DecisionSnapshots C1 leakage guard (market_pax_t4q): mismatches=0
+[PASS] DecisionSnapshots D1 range sanity: neg_carriers=0, share_out_of_range=0, demand_out=0, network_out=0, competition_out=0, stability_out=0, route_score_out=0

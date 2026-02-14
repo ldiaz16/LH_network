@@ -1,0 +1,28 @@
+[INFO] RouteQuarter A1 row count: rows=233102
+[INFO] RouteQuarter A1a allowlist rows: allowed_rows=213423 (91.56%)
+[INFO] RouteQuarter A1b allowlist airports: allowed_airports=530
+[INFO] RouteQuarter A1c in-scope transatlantic: rows=42595 (18.27%)
+[PASS] RouteQuarter A2 unique key: distinct=233102
+[PASS] RouteQuarter A3 in-scope logic: mismatches=0
+[PASS] RouteQuarter A4 lf_flag consistency: mismatches=0
+[PASS] RouteQuarter B1 non-negative metrics: neg_pax=0, neg_seats=0, neg_departures=0
+[WARN] RouteQuarter B2 LF severe: lf_over_1.2=20
+[WARN] RouteQuarter B3 LF high: lf_over_1.05=82
+[INFO] RouteQuarter B4 LF flags: OK=190337, SEATS_ZERO=42660, LF_GT_1=85, LF_GT_1_2=20
+[INFO] RouteQuarter B5 LF severe seats: seats_zero=0, seats_tiny=19 (<= 10)
+[INFO] RouteQuarter B6 LF severe top rows: 5Y MIA-SCL 2022Q1 lf_raw=6.000 seats=1 pax=6 market=MIA-SCL; 5Y SCL-MIA 2022Q1 lf_raw=3.077 seats=13 pax=40 market=SCL-MIA; 5Y HNL-AKL 2022Q1 lf_raw=3.000 seats=1 pax=3 market=HNL-AKL; 5Y HNL-MEL 2022Q1 lf_raw=3.000 seats=1 pax=3 market=HNL-MEL; 5Y MIA-GRU 2022Q3 lf_raw=3.000 seats=1 pax=3 market=MIA-GRU; 5Y SCL-MIA 2022Q3 lf_raw=3.000 seats=1 pax=3 market=SCL-MIA; 5Y MIA-MAO 2023Q3 lf_raw=3.000 seats=1 pax=3 market=MIA-MAO; 5Y MIA-EZE 2022Q1 lf_raw=2.500 seats=4 pax=10 market=MIA-EZE; 5Y MIA-AMS 2022Q1 lf_raw=2.000 seats=1 pax=2 market=MIA-AMS; 5Y BOG-MIA 2023Q1 lf_raw=2.000 seats=2 pax=4 market=BOG-MIA
+[INFO] RouteQuarter B7 LF severe top carriers: 5Y=20
+[INFO] RouteQuarter B8 LF severe top markets: MIA-SCL=3, MIA-UIO=3, AKL-HNL=1, AMS-MIA=1, ANC-CSX=1, ANC-KHN=1, ANC-NRT=1, ANC-TAO=1, BOG-MIA=1, EZE-MIA=1
+[PASS] RouteQuarter C1 region coverage: missing=16574 (7.11%) overall; scoped_missing=439 (0.29%) on carrier_in_scope+allowlist (rows=151489)
+[INFO] RouteQuarter C1a region missing in-scope: missing_in_scope=0 (0.00%)
+[INFO] RouteQuarter C1b region missing allowlist: missing_allowlist=11067 (5.19%)
+[INFO] RouteQuarter C1c region missing carrier-scope: missing_carrier_scope=956 (0.61%)
+[INFO] RouteQuarter C1d region missing carrier+allowlist: missing_carrier_allowlist=439 (0.29%)
+[INFO] RouteQuarter C0 region missing split: orig_only=8488 (51.21%), dest_only=7568 (45.66%), both=518 (3.13%)
+[INFO] RouteQuarter C2 missing orig airports: TEB=2702, OPF=1034, VNY=660, FXE=350, FOK=270, BCT=261, CSL=231, LCK=210, FRG=161, SCF=152, PTK=136, ORL=106, BS3=103, DOV=102, KEH=94, MPB=89, LKE=87, NGU=79, TMB=70, PWK=65, SUA=64, MQY=58, ASE=53, TZN=53, SUU=51
+[INFO] RouteQuarter C4 missing orig concentration: top_25_share=80.40% (7241/9006)
+[INFO] RouteQuarter C3 missing dest airports: TEB=2671, OPF=1015, VNY=442, FXE=374, BCT=267, FOK=266, CSL=244, LCK=192, SCF=178, FRG=168, LKE=124, KEH=110, BS3=102, SDM=100, PTK=95, ORL=90, PWK=90, NGU=87, TMB=74, SUA=66, DOV=59, TLN=58, TZN=55, MPB=50, HBI=45
+[INFO] RouteQuarter C5 missing dest concentration: top_25_share=86.84% (7022/8086)
+[INFO] RouteQuarter C6 missing carriers: VJT=3308, 13Q=1368, 3FQ=1265, TI=834, 27Q=638, TJ=614, 3EQ=516, M5=450, 15Q=446, 36Q=414, LF=342, KD=340, AOQ=277, IFQ=263, 14Q=242, W7=219, GFQ=196, HAQ=187, GCQ=185, 1HQ=156, SVW=147, 5Y=138, JCO=131, N8=129, 2UQ=116
+[INFO] RouteQuarter C7 missing carrier concentration: top_carrier=VJT (3308, 19.96%)
+[PASS] RouteQuarter D1 period formatting: invalid=0

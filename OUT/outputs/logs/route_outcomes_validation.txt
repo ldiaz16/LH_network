@@ -1,0 +1,10 @@
+[INFO] RouteOutcomes A1 row count: rows=741
+[PASS] RouteOutcomes A2 unique key: distinct=741
+[PASS] RouteOutcomes A3 required fields present: missing_carrier=0, missing_orig=0, missing_dest=0, missing_launch_period=0, missing_launch_period_id=0, missing_label_tier=0
+[PASS] RouteOutcomes B1 windowing leakage: mismatches=0
+[INFO] RouteOutcomes C1 H2 coverage: full_coverage=225/741 (30.36%)
+[INFO] RouteOutcomes C2 label readiness: label_ok=323/741 (43.59%) h2_missing_1=106 h2_missing_many=410 lf_missing_1=113 lf_missing_many=403 tier_a=219 tier_b=104 tier_c=418
+[PASS] RouteOutcomes D1 survive/exists consistency warn: survive_true_exists_q3_6_zero=0
+[PASS] RouteOutcomes D2 survive/exists consistency fail: survive_false_exists_q3_6_eq_4=0
+[PASS] RouteOutcomes E1 LF range: out_of_range=0
+[PASS] RouteOutcomes E2 LF high: lf_over_1.05=0

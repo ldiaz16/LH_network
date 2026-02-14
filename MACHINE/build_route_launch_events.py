@@ -2,51 +2,9 @@
 from __future__ import annotations
 
 import argparse
-import csv
-import json
 from pathlib import Path
 
 import duckdb
-
-
-def _load_airport_regions_csv(path: Path) -> dict[str, str]:
-    airports: dict[str, str] = {}
-    with path.open("r", encoding="utf-8", newline="") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            airport = str(row.get("airport") or row.get("iata") or "").strip().upper()
-            region = str(row.get("region") or "").strip().upper()
-            if len(airport) != 3 or region not in {"NA", "EU", "OTHER"}:
-                continue
-            airports.setdefault(airport, region)
-    return airports
-
-
-def _load_airport_regions_json(path: Path) -> dict[str, str]:
-    data = json.loads(path.read_text(encoding="utf-8"))
-    airports: dict[str, str] = {}
-    for row in data:
-        iata = row.get("iata")
-        continent = row.get("continent")
-        if not iata:
-            continue
-        iata = str(iata).strip().upper()
-        if len(iata) != 3:
-            continue
-        continent = str(continent or "").strip().upper()
-        if continent == "NA":
-            region = "NA"
-        elif continent == "EU":
-            region = "EU"
-        else:
-            region = "OTHER"
-        airports.setdefault(iata, region)
-    return airports
-
-
-def _register_airport_regions(con: duckdb.DuckDBPyConnection, airports: dict[str, str]) -> None:
-    con.execute("CREATE TEMP TABLE airport_region (airport VARCHAR, region VARCHAR)")
-    con.executemany("INSERT INTO airport_region VALUES (?, ?)", list(airports.items()))
 
 
 def _build_events_table(
@@ -78,47 +36,19 @@ def _build_events_table(
         restart_sum_alias = "0"
 
     query = f"""
-    WITH base AS (
+    WITH regioned AS (
       SELECT
-        CAST(year AS INTEGER) AS year,
-        CAST(month AS INTEGER) AS month,
-        UPPER(TRIM(origin)) AS origin,
-        UPPER(TRIM(dest)) AS dest,
         UPPER(TRIM(carrier)) AS carrier,
+        UPPER(TRIM(orig)) AS origin,
+        UPPER(TRIM(dest)) AS dest,
+        CAST(period_id AS INTEGER) AS period,
         CAST(pax AS DOUBLE) AS pax,
-        CAST(departures AS DOUBLE) AS departures
+        CAST(departures AS DOUBLE) AS departures,
+        CAST(direction AS VARCHAR) AS direction
       FROM parquet_scan(?)
-      WHERE origin IS NOT NULL
-        AND dest IS NOT NULL
+      WHERE carrier_in_scope
+        AND in_scope_transatlantic
         {carrier_filter_sql}
-    ),
-    quarterly AS (
-      SELECT
-        carrier,
-        origin,
-        dest,
-        year,
-        CAST((month - 1) // 3 AS INTEGER) AS quarter_index,
-        CAST(year * 4 + ((month - 1) // 3) AS INTEGER) AS period,
-        SUM(pax) AS pax,
-        SUM(departures) AS departures
-      FROM base
-      GROUP BY 1,2,3,4,5,6
-    ),
-    regioned AS (
-      SELECT
-        q.*,
-        ao.region AS origin_region,
-        ad.region AS dest_region,
-        CASE
-          WHEN ao.region = 'NA' AND ad.region = 'EU' THEN 'NA->EU'
-          WHEN ao.region = 'EU' AND ad.region = 'NA' THEN 'EU->NA'
-          ELSE NULL
-        END AS direction
-      FROM quarterly q
-      LEFT JOIN airport_region ao ON ao.airport = q.origin
-      LEFT JOIN airport_region ad ON ad.airport = q.dest
-      WHERE direction IS NOT NULL
     ),
     routes AS (
       SELECT DISTINCT carrier, origin, dest, direction FROM regioned
@@ -242,20 +172,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Detect new transatlantic route launches.")
     parser.add_argument(
         "--t100-int",
-        default="OUT/data/processed/t100_int_min.parquet",
-        help="International T100 minimal parquet.",
-    )
-    parser.add_argument(
-        "--airport-region",
-        default="IN/Information/airport_region.csv",
-        help="Airport region lookup (CSV with airport,region).",
-    )
-    parser.add_argument(
-        "--airports-json",
-        "--airports",
-        dest="airports_json",
-        default="IN/Information/airports.json",
-        help="Fallback airports JSON for region mapping.",
+        default="OUT/data/processed/route_quarter_facts.parquet",
+        help="Route-quarter facts parquet (canonical).",
     )
     parser.add_argument(
         "--out-csv",
@@ -282,33 +200,19 @@ def main() -> int:
     args = parser.parse_args()
 
     t100_path = Path(args.t100_int)
-    airport_region_path = Path(args.airport_region)
-    airports_json_path = Path(args.airports_json)
     out_csv = Path(args.out_csv)
     out_parquet = Path(args.out_parquet)
 
     if not t100_path.exists():
         raise SystemExit(f"Missing input: {t100_path}")
-    if not airport_region_path.exists() and not airports_json_path.exists():
-        raise SystemExit(
-            f"Missing input: {airport_region_path} and {airports_json_path}"
-        )
 
     if (out_csv.exists() or out_parquet.exists()) and not args.overwrite:
         raise SystemExit("Outputs already exist. Re-run with --overwrite to replace them.")
-
-    if airport_region_path.exists():
-        airports = _load_airport_regions_csv(airport_region_path)
-    else:
-        airports = _load_airport_regions_json(airports_json_path)
-    if not airports:
-        raise SystemExit("No airports loaded from region lookup.")
 
     out_csv.parent.mkdir(parents=True, exist_ok=True)
     out_parquet.parent.mkdir(parents=True, exist_ok=True)
 
     con = duckdb.connect(database=":memory:")
-    _register_airport_regions(con, airports)
     _build_events_table(
         con,
         t100_path=t100_path,

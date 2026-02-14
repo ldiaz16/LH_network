@@ -1,0 +1,77 @@
+# ML v0 Training Report
+Date: 2026-01-19 18:21
+
+## Configuration
+- Model: LogisticRegression (liblinear, balanced)
+- train_max_launch_period_id: 8091
+- model_hash: c71d1db731cb
+- Features: 19 total (16 numeric, 1 binary, 2 categorical)
+
+## Data Summary
+- Total rows (label_ok=TRUE): 969
+- Train rows: 726
+- Test rows: 243
+
+## Metrics
+
+### Train Set
+- Baseline success rate: 0.583
+- AUC: 0.715
+- hit@10%: 0.972
+- hit@20%: 0.848
+- Gradient (d10-d1): 0.712
+- Mean pred (y=1): 0.569
+- Mean pred (y=0): 0.431
+
+### Test Set
+- Baseline success rate: 0.395
+- AUC: 0.520
+- hit@10%: 0.625
+- hit@20%: 0.438
+- Gradient (d10-d1): 0.160
+- Mean pred (y=1): 0.707
+- Mean pred (y=0): 0.693
+
+## Top Coefficients (by absolute value)
+| Rank | Feature | Coefficient |
+| --- | --- | --- |
+| 1 | presence_share_base | 1.2426 |
+| 2 | presence_effective | -1.0208 |
+| 3 | dest_carrier_dep_t4q | -0.8260 |
+| 4 | market_pax_t4q | 0.6663 |
+| 5 | orig_intl_dep_t4q | -0.6596 |
+| 6 | dest_carrier_pax_t4q | 0.6281 |
+| 7 | orig_total_dep_std_t4q | 0.5803 |
+| 8 | demand_headroom_base | -0.4900 |
+| 9 | carrier_alliance_NONE | 0.3583 |
+| 10 | orig_carrier_pax_t4q | 0.3364 |
+| 11 | orig_carrier_dep_t4q | -0.3270 |
+| 12 | carrier_alliance_SKYTEAM | -0.3157 |
+| 13 | disruptor_flag | 0.3011 |
+| 14 | market_top_carrier_share_t4q | 0.2218 |
+| 15 | alliance_support_score | 0.1702 |
+
+## Feature List
+```
+[
+  "orig_carrier_dep_t4q",
+  "dest_carrier_dep_t4q",
+  "orig_carrier_pax_t4q",
+  "dest_carrier_pax_t4q",
+  "market_pax_t4q",
+  "market_dep_t4q",
+  "market_num_carriers_t4q",
+  "market_top_carrier_share_t4q",
+  "market_pax_std_t4q",
+  "orig_total_dep_std_t4q",
+  "orig_intl_dep_t4q",
+  "dest_intl_dep_t4q",
+  "demand_headroom_base",
+  "presence_share_base",
+  "alliance_support_score",
+  "presence_effective",
+  "disruptor_flag",
+  "carrier_alliance",
+  "decision_lag_q"
+]
+```
