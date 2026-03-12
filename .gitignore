@@ -27,3 +27,33 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Data files
+*.parquet
+*.csv
+*.xlsx
+*.zip
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.pptx
+
+# Large model files
+*.joblib
+od_connecting_demand.json
+
+# DB1C raw data
+DB1C Parquets/
+
+# Node
+node_modules/
+
+# Frontend build output (rebuilt on deploy)
+airline-network-viz/frontend/dist/
+
+# Cache
+.cache/
+.mplconfig/
